@@ -3,14 +3,14 @@ import './App.css'
 import ToDo from './todo'
 
 function App() {
-
+  const time = 50;
 
   return (
     <>
       <h1>React core concept</h1>
-      <ToDo task = "learn react" isDone = {true}></ToDo>
+      <ToDo task = "learn react" isDone = {true} time = {time}></ToDo>
       <ToDo task = "Revice js" isDone = {false}></ToDo>
-      <ToDo task = "Take a Shower" isDone = {true}></ToDo>
+      <ToDo task = "Take a Shower" isDone = {true} time = "100"></ToDo>
       {/* <Person name="towfique"></Person>
       <div className='cards'>
         <Jobs count="5" title="Web developer"></Jobs>
